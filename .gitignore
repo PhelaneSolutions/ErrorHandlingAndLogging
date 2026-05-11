@@ -1,0 +1,31 @@
+## .NET
+bin/
+obj/
+
+## User-specific files
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+## Visual Studio
+.vs/
+TestResults/
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Build artifacts
+artifacts/
+*.nupkg
+
+## Logs
+*.log
+
+## OS files
+Thumbs.db
+.DS_Store
